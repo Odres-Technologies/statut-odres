@@ -1,0 +1,43 @@
+/* Thème ODRES pour la page de statut (Upptime).
+   Couleurs : jetons de la charte ODRES (static/css/odres-brand.css du dépôt odres-erp).
+   Police : Poppins, la police du produit, servie depuis ce dépôt (aucun service externe).
+   Contraste (WCAG 2.2 AA) : le texte des pastilles est en encre #181C20, jamais en blanc.
+     encre sur vert Odres #63B9AA : 7,4:1   (blanc sur ce vert : 2,3:1, refusé)
+     encre sur ambre #F5B301      : 9,2:1
+     encre sur rouge #EF4444      : 4,6:1
+   Pas de trait de couleur sur le bord des blocs (bordures gauche = couleur de bordure). */
+@font-face { font-family: Poppins; font-style: normal; font-weight: 400; font-display: swap; src: url(poppins-400.woff2) format('woff2'); }
+@font-face { font-family: Poppins; font-style: normal; font-weight: 500; font-display: swap; src: url(poppins-500.woff2) format('woff2'); }
+@font-face { font-family: Poppins; font-style: normal; font-weight: 600; font-display: swap; src: url(poppins-600.woff2) format('woff2'); }
+@font-face { font-family: Poppins; font-style: normal; font-weight: 700; font-display: swap; src: url(poppins-700.woff2) format('woff2'); }
+:root {
+  --body-background-color: #F4F7F6;          /* --od-background */
+  --body-text-color: #181C20;                /* --od-ink */
+  --card-background-color: #FFFFFF;          /* --od-surface */
+  --nav-background-color: #181C20;           /* --od-ink */
+  --nav-border-bottom-color: #181C20;
+  --nav-current-border-bottom-color: #63B9AA; /* --od-green */
+  --card-border-color: #CFE9E1;              /* --od-green-line */
+  --down-border-left-color: #CFE9E1;
+  --down-background-color: #FDECEC;          /* fond clair de l'état « En panne » */
+  --degraded-border-left-color: #CFE9E1;
+  --up-border-left-color: #CFE9E1;
+  --tag-color: #181C20;                      /* --od-ink */
+  --tag-up-background-color: #63B9AA;        /* --od-green */
+  --tag-down-background-color: #EF4444;      /* --od-danger */
+  --tag-degraded-background-color: #F5B301;  /* --od-amber */
+  --change-background-color: #FEF3D0;        /* fond clair de l'ambre */
+  --error-button-border-color: #3E8E7E;      /* --od-green-deep */
+  --error-button-background-color: #63B9AA;
+  --error-button-color: #181C20;
+  --submit-button-border-color: #3E8E7E;
+  --submit-button-background-color: #63B9AA;
+  --submit-button-color: #181C20;
+  --graph-opacity: 1;
+  --graph-filter: none;
+}
+body { font-family: Poppins, system-ui, -apple-system, 'Segoe UI', sans-serif; }
+h1, h2, h3 { font-family: Poppins, system-ui, -apple-system, 'Segoe UI', sans-serif; }
+nav a, nav a:visited { color: #FFFFFF; }   /* barre foncée : le logo officiel (version pour fond foncé) reste tel quel */
+a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px solid #181C20; outline-offset: 2px; }
+nav a:focus-visible { outline-color: #8ED1C5; }   /* --od-green-light, visible sur la barre foncée */

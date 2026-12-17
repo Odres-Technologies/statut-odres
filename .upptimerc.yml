@@ -1,31 +1,147 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+# Page de statut Odres · configuration Upptime
+# Aucun mot de passe ni clé dans ce fichier : le jeton GitHub se range dans les secrets du dépôt (GH_PAT).
 
+owner: Odres-Technologies # l'organisation GitHub d'Odres
+repo: statut-odres        # le nom du dépôt créé depuis le modèle
+user-agent: odres-status
+
+# Services surveillés toutes les 5 minutes.
+# Les deux premiers existent déjà. Les suivants attendent une adresse de contrôle par service,
+# à fournir par le développement (voir le guide) : enlever le # devant chaque bloc une fois l'adresse en ligne
+# (les trois lignes du bloc : name, url, maxResponseTime). Une adresse répond 200 si le service fonctionne, 503 sinon.
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+  - name: Connexion et comptes
+    url: https://app.odres.io/auth/login/client/
+    maxResponseTime: 5000
+  - name: Site odres.io
+    url: https://odres.io
+    maxResponseTime: 5000
+  # - name: Planning
+  #   url: https://app.odres.io/health/planning/
+  #   maxResponseTime: 5000
+  # - name: Pointage OdClock
+  #   url: https://app.odres.io/health/odclock/
+  #   maxResponseTime: 5000
+  # - name: RH et documents
+  #   url: https://app.odres.io/health/rh/
+  #   maxResponseTime: 5000
+  # - name: Qualité & HACCP
+  #   url: https://app.odres.io/health/haccp/
+  #   maxResponseTime: 5000
+  # - name: Stock et achats
+  #   url: https://app.odres.io/health/stock/
+  #   maxResponseTime: 5000
+  # - name: Finance
+  #   url: https://app.odres.io/health/finance/
+  #   maxResponseTime: 5000
+  # - name: Caisse (synchronisation)
+  #   url: https://app.odres.io/health/caisse/
+  #   maxResponseTime: 5000
+  # - name: Peppol (e-invoice.be)
+  #   url: https://app.odres.io/health/peppol/
+  #   maxResponseTime: 5000
+  # - name: E-mails (Mailjet)
+  #   url: https://app.odres.io/health/mail/
+  #   maxResponseTime: 5000
+  # - name: OdStaff
+  #   url: https://app.odres.io/health/odstaff/
+  #   maxResponseTime: 5000
+  # - name: OdKiosk
+  #   url: https://app.odres.io/health/odkiosk/
+  #   maxResponseTime: 5000
+  # - name: OdStock
+  #   url: https://app.odres.io/health/odstock/
+  #   maxResponseTime: 5000
+
+  # À venir, service pas encore en ligne : ne pas activer. Ces deux services n'existent pas encore dans l'outil
+  # et leur adresse de contrôle répond 404. À activer seulement le jour où le service et son contrôle existent.
+  # - name: Lueur
+  #   url: https://app.odres.io/health/lueur/
+  #   maxResponseTime: 5000
+  # - name: Cartes wallet
+  #   url: https://app.odres.io/health/wallet/
+  #   maxResponseTime: 5000
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  # Adresse provisoire fournie par GitHub. Quand le DNS « status » existe chez one.com :
+  # remplacer la ligne baseUrl par « cname: status.odres.io » et les adresses ci-dessous par https://odres-technologies.github.io/statut-odres/…
+  baseUrl: /statut-odres
+  name: Odres · état des services
+  logoUrl: https://odres-technologies.github.io/statut-odres/logo.svg          # logo officiel, déposé tel quel dans assets/
+  favicon: https://odres-technologies.github.io/statut-odres/favicon.png       # favicon officiel, déposé tel quel dans assets/
+  faviconSvg: https://odres-technologies.github.io/statut-odres/favicon.svg    # même icône en SVG, déposée telle quelle dans assets/
+  themeUrl: https://odres-technologies.github.io/statut-odres/odres.css
+  introTitle: "État des services Odres"
+  introMessage: "Cette page est hébergée à part de l’outil : elle reste visible même pendant une panne. Une question ? Écrivez à support@odres.io."
   navbar:
-    - title: Status
+    - title: État des services
       href: /
-    - title: GitHub
-      href: https://github.com/$OWNER/$REPO
+    - title: Retour sur odres.io
+      href: https://odres.io
+  metaTags:
+    - name: robots
+      content: noindex
 
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
+# La page en français
+i18n:
+  locale: fr-BE
+  activeIncidents: Incidents en cours
+  allSystemsOperational: Tous les services fonctionnent
+  incidentReport: "Rapport de l’incident n° $NUMBER →"
+  activeIncidentSummary: Ouvert le $DATE · $POSTS mise(s) à jour
+  incidentTitle: Incident n° $NUMBER
+  incidentDetails: Détail de l’incident
+  incidentFixed: Résolu
+  incidentOngoing: En cours
+  incidentOpenedAt: Ouvert le
+  incidentClosedAt: Résolu le
+  incidentViewOnGitHub: Voir le détail
+  incidentCommentSummary: Publié le $DATE par $AUTHOR
+  incidentBack: ← Tous les incidents
+  pastIncidents: Incidents passés
+  pastIncidentsResolved: Résolu en $MINUTES minutes · $POSTS mise(s) à jour
+  liveStatus: En direct
+  overallUptime: "Disponibilité : $UPTIME"
+  overallUptimeTitle: Disponibilité
+  averageResponseTime: "Temps de réponse moyen : $TIME ms"
+  averageResponseTimeTitle: Temps de réponse moyen
+  sevelDayResponseTime: Temps de réponse sur 7 jours
+  responseTimeMs: Temps de réponse (ms)
+  up: Opérationnel
+  down: En panne
+  degraded: Dégradé
+  ms: ms
+  loading: Chargement
+  navGitHub: GitHub
+  footer: "© Odres · page fournie par [Upptime](https://upptime.js.org)"
+  rateLimitExceededTitle: Trop de visites
+  rateLimitExceededIntro: Cette page a été consultée trop souvent depuis votre connexion. Réessayez dans une heure.
+  rateLimitExceededWhatDoesErrorMean: Que se passe-t-il ?
+  rateLimitExceededErrorMeaning: La page lit l’état des services auprès de GitHub, qui limite le nombre de lectures par heure et par connexion.
+  rateLimitExceededErrorHowCanFix: Que faire ?
+  rateLimitExceededErrorFix: Patientez une heure, ou écrivez à support@odres.io.
+  rateLimitExceededGeneratePAT: En savoir plus
+  rateLimitExceededHasSet: Un jeton est enregistré.
+  rateLimitExceededRemoveToken: Retirer le jeton
+  rateLimitExceededGitHubPAT: Jeton GitHub
+  rateLimitExceededCopyPastePAT: Collez votre jeton
+  rateLimitExceededSaveToken: Enregistrer
+  errorTitle: Une erreur s’est produite
+  errorIntro: L’état des services n’a pas pu être chargé.
+  errorText: Réessayez dans quelques instants.
+  errorHome: Retour à l’accueil
+  pastScheduledMaintenance: Maintenances passées
+  scheduledMaintenance: Maintenance planifiée
+  scheduledMaintenanceSummaryStarted: Commencée le $DATE pour $DURATION minutes
+  scheduledMaintenanceSummaryStarts: Prévue le $DATE pour $DURATION minutes
+  startedAt: Commencée le
+  startsAt: Prévue le
+  duration: Durée
+  durationMin: $DURATION minutes
+  incidentCompleted: Terminée
+  incidentScheduled: Planifiée
+  duration24H: 24 h
+  duration7D: 7 j
+  duration30D: 30 j
+  duration1Y: 1 an
+  durationAll: tout

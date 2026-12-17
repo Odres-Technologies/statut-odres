@@ -64,3 +64,13 @@ nav li.odres-langues-li { display: inline-flex; align-items: center; }
 
 /* Page « Trop de visites » : le formulaire de jeton GitHub n'est pas pour les visiteurs */
 body.odres-limite main form, body.odres-limite main a[href*="personal-access-token"] { display: none; }
+/* Téléphone : en-tête compacte — logo et langues sur une ligne, liens dessous */
+@media (max-width: 700px) {
+  nav { padding: 0 16px !important; }
+  nav .container { position: relative; padding: 4px 0 0 !important; align-items: flex-start !important; }
+  nav a.logo { margin-right: 0 !important; }
+  nav ul { gap: 0 20px; justify-content: flex-start !important; }
+  nav ul li a { padding: 10px 0 !important; min-height: 44px; line-height: 1.3 !important; display: flex !important; align-items: center; font-size: 15px; }
+  nav li.odres-langues-li { position: absolute; top: 7px; right: 0; }
+  nav li.odres-langues-li .odres-langues { margin: 0; }
+}

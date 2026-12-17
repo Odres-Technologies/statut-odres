@@ -61,3 +61,6 @@ nav li.odres-langues-li { display: inline-flex; align-items: center; }
   nav ul { flex-wrap: wrap; overflow: visible; width: 100%; padding: 0; margin: 0; }
   nav ul li a { padding-left: 0; }
 }
+
+/* Page « Trop de visites » : le formulaire de jeton GitHub n'est pas pour les visiteurs */
+body.odres-limite main form, body.odres-limite main a[href*="personal-access-token"] { display: none; }

@@ -69,6 +69,8 @@ status-website:
   favicon: https://status.odres.io/favicon.png       # favicon officiel, déposé tel quel dans assets/
   faviconSvg: https://status.odres.io/favicon.svg    # même icône en SVG, déposée telle quelle dans assets/
   themeUrl: https://status.odres.io/odres.css
+  scripts:                                          # sélecteur de langue FR / NL / EN (assets/langues.js)
+    - src: https://status.odres.io/langues.js
   introTitle: "État des services Odres"
   introMessage: "Cette page est hébergée à part de l’outil : elle reste visible même pendant une panne. Une question ? Écrivez à support@odres.io."
   navbar:

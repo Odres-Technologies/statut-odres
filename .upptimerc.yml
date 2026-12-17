@@ -63,14 +63,12 @@ sites:
   #   maxResponseTime: 5000
 
 status-website:
-  # Adresse provisoire fournie par GitHub. Quand le DNS « status » existe chez one.com :
-  # remplacer la ligne baseUrl par « cname: status.odres.io » et les adresses ci-dessous par https://odres-technologies.github.io/statut-odres/…
-  baseUrl: /statut-odres
+  cname: status.odres.io
   name: Odres · état des services
-  logoUrl: https://odres-technologies.github.io/statut-odres/logo.svg          # logo officiel, déposé tel quel dans assets/
-  favicon: https://odres-technologies.github.io/statut-odres/favicon.png       # favicon officiel, déposé tel quel dans assets/
-  faviconSvg: https://odres-technologies.github.io/statut-odres/favicon.svg    # même icône en SVG, déposée telle quelle dans assets/
-  themeUrl: https://odres-technologies.github.io/statut-odres/odres.css
+  logoUrl: https://status.odres.io/logo.svg          # logo officiel, déposé tel quel dans assets/
+  favicon: https://status.odres.io/favicon.png       # favicon officiel, déposé tel quel dans assets/
+  faviconSvg: https://status.odres.io/favicon.svg    # même icône en SVG, déposée telle quelle dans assets/
+  themeUrl: https://status.odres.io/odres.css
   introTitle: "État des services Odres"
   introMessage: "Cette page est hébergée à part de l’outil : elle reste visible même pendant une panne. Une question ? Écrivez à support@odres.io."
   navbar:

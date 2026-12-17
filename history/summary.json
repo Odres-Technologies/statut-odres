@@ -149,19 +149,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/app.odres.io.ico",
     "slug": "caisse-synchronisation",
     "status": "up",
-    "uptime": "7.82%",
-    "uptimeDay": "7.82%",
-    "uptimeWeek": "7.82%",
-    "uptimeMonth": "7.82%",
-    "uptimeYear": "7.82%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 356,
     "timeDay": 356,
     "timeWeek": 356,
     "timeMonth": 356,
     "timeYear": 356,
-    "dailyMinutesDown": {
-      "2026-12-17": 4
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "E-mails (Mailjet)",

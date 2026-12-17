@@ -41,3 +41,17 @@ h1, h2, h3 { font-family: Poppins, system-ui, -apple-system, 'Segoe UI', sans-se
 nav a, nav a:visited { color: #FFFFFF; }   /* barre foncée : le logo officiel (version pour fond foncé) reste tel quel */
 a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px solid #181C20; outline-offset: 2px; }
 nav a:focus-visible { outline-color: #8ED1C5; }   /* --od-green-light, visible sur la barre foncée */
+
+/* Sélecteur de langue FR / NL / EN (assets/langues.js) */
+.odres-langues { display: inline-flex; gap: 2px; margin-left: auto; padding: 3px; border-radius: 999px; background: rgba(255,255,255,.1); }
+.odres-langues button { min-width: 40px; min-height: 32px; padding: 0 10px; border: 0; border-radius: 999px; background: transparent; color: #FFFFFF; font: inherit; font-size: 13px; font-weight: 600; letter-spacing: .02em; cursor: pointer; transition: background-color .12s ease; }
+.odres-langues button:hover { background: rgba(255,255,255,.14); }
+.odres-langues button[aria-pressed="true"] { background: #63B9AA; color: #181C20; }
+.odres-langues button:focus-visible { outline: 2px solid #8ED1C5; outline-offset: 2px; }
+@media (max-width: 600px) { .odres-langues { margin: 8px 0 0; } }
+@media (prefers-reduced-motion: reduce) { .odres-langues button { transition: none; } }
+
+/* Logo : hauteur fixe dans la barre, quelle que soit la taille du fichier */
+nav a.logo img { height: 28px !important; max-height: 28px !important; width: auto !important; }
+@media (max-width: 600px) { nav a.logo > div { display: none; } }
+nav .container { flex-wrap: wrap; row-gap: 6px; }

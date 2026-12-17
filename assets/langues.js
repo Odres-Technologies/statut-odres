@@ -73,7 +73,11 @@
       if (el.getAttribute('placeholder') !== out) el.setAttribute('placeholder', out);
     });
   }
-  function all() { document.documentElement.lang = lang === 'fr' ? 'fr-BE' : lang; walk(document.body); attrs(); title(); paint(); }
+  function limite() {   // page « Trop de visites » : pas de formulaire de jeton pour les visiteurs
+    var on = location.pathname.indexOf('rate-limit-exceeded') >= 0;
+    if (document.body && document.body.classList.contains('odres-limite') !== on) document.body.classList.toggle('odres-limite', on);
+  }
+  function all() { document.documentElement.lang = lang === 'fr' ? 'fr-BE' : lang; walk(document.body); attrs(); title(); paint(); limite(); }
   var box = null;
   function paint() {
     if (!box) return;
@@ -116,7 +120,7 @@
         if (m.type === 'characterData') apply(m.target);
         else Array.prototype.forEach.call(m.addedNodes, walk);
       });
-      attrs(); title();
+      attrs(); title(); limite();
     }).observe(document.documentElement, { childList: true, subtree: true, characterData: true });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();

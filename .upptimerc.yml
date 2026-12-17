@@ -1,4 +1,5 @@
 # Page de statut Odres · configuration Upptime
+# À coller tel quel dans le fichier .upptimerc.yml du dépôt GitHub créé depuis le modèle upptime/upptime.
 # Aucun mot de passe ni clé dans ce fichier : le jeton GitHub se range dans les secrets du dépôt (GH_PAT).
 
 owner: Odres-Technologies # l'organisation GitHub d'Odres
@@ -70,6 +71,7 @@ status-website:
   faviconSvg: https://status.odres.io/favicon.svg    # même icône en SVG, déposée telle quelle dans assets/
   themeUrl: https://status.odres.io/odres.css
   scripts:                                          # sélecteur de langue FR / NL / EN (assets/langues.js)
+    - src: https://status.odres.io/memoire.js      # garde 5 minutes les lectures GitHub (limite de 60 par heure)
     - src: https://status.odres.io/langues.js
   introTitle: "État des services Odres"
   introMessage: "Cette page est hébergée à part de l’outil : elle reste visible même pendant une panne. Une question ? Écrivez à support@odres.io."

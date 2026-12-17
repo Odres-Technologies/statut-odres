@@ -43,15 +43,21 @@ a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible
 nav a:focus-visible { outline-color: #8ED1C5; }   /* --od-green-light, visible sur la barre foncée */
 
 /* Sélecteur de langue FR / NL / EN (assets/langues.js) */
-.odres-langues { display: inline-flex; gap: 2px; margin-left: auto; padding: 3px; border-radius: 999px; background: rgba(255,255,255,.1); }
+.odres-langues { display: inline-flex; gap: 2px; margin-left: 12px; padding: 3px; vertical-align: middle; border-radius: 999px; background: rgba(255,255,255,.1); }
 .odres-langues button { min-width: 40px; min-height: 32px; padding: 0 10px; border: 0; border-radius: 999px; background: transparent; color: #FFFFFF; font: inherit; font-size: 13px; font-weight: 600; letter-spacing: .02em; cursor: pointer; transition: background-color .12s ease; }
 .odres-langues button:hover { background: rgba(255,255,255,.14); }
 .odres-langues button[aria-pressed="true"] { background: #63B9AA; color: #181C20; }
 .odres-langues button:focus-visible { outline: 2px solid #8ED1C5; outline-offset: 2px; }
-@media (max-width: 600px) { .odres-langues { margin: 8px 0 0; } }
+@media (max-width: 600px) { .odres-langues { margin: 6px 0 8px; } }
 @media (prefers-reduced-motion: reduce) { .odres-langues button { transition: none; } }
 
 /* Logo : hauteur fixe dans la barre, quelle que soit la taille du fichier */
 nav a.logo img { height: 28px !important; max-height: 28px !important; width: auto !important; }
 @media (max-width: 600px) { nav a.logo > div { display: none; } }
-nav .container { flex-wrap: wrap; row-gap: 6px; }
+nav ul { align-items: center; }
+nav li.odres-langues-li { display: inline-flex; align-items: center; }
+@media (max-width: 700px) {
+  nav .container { flex-direction: column; align-items: flex-start; }
+  nav ul { flex-wrap: wrap; overflow: visible; width: 100%; padding: 0; margin: 0; }
+  nav ul li a { padding-left: 0; }
+}

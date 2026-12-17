@@ -16,42 +16,42 @@ sites:
   - name: Site odres.io
     url: https://odres.io
     maxResponseTime: 5000
-  # - name: Planning
-  #   url: https://app.odres.io/health/planning/
-  #   maxResponseTime: 5000
-  # - name: Pointage OdClock
-  #   url: https://app.odres.io/health/odclock/
-  #   maxResponseTime: 5000
-  # - name: RH et documents
-  #   url: https://app.odres.io/health/rh/
-  #   maxResponseTime: 5000
-  # - name: Qualité & HACCP
-  #   url: https://app.odres.io/health/haccp/
-  #   maxResponseTime: 5000
-  # - name: Stock et achats
-  #   url: https://app.odres.io/health/stock/
-  #   maxResponseTime: 5000
-  # - name: Finance
-  #   url: https://app.odres.io/health/finance/
-  #   maxResponseTime: 5000
-  # - name: Caisse (synchronisation)
-  #   url: https://app.odres.io/health/caisse/
-  #   maxResponseTime: 5000
+  - name: Planning
+    url: https://app.odres.io/health/planning/
+    maxResponseTime: 5000
+  - name: Pointage OdClock
+    url: https://app.odres.io/health/odclock/
+    maxResponseTime: 5000
+  - name: RH et documents
+    url: https://app.odres.io/health/rh/
+    maxResponseTime: 5000
+  - name: Qualité & HACCP
+    url: https://app.odres.io/health/haccp/
+    maxResponseTime: 5000
+  - name: Stock et achats
+    url: https://app.odres.io/health/stock/
+    maxResponseTime: 5000
+  - name: Finance
+    url: https://app.odres.io/health/finance/
+    maxResponseTime: 5000
+  - name: Caisse (synchronisation)
+    url: https://app.odres.io/health/caisse/
+    maxResponseTime: 5000
   # - name: Peppol (e-invoice.be)
   #   url: https://app.odres.io/health/peppol/
   #   maxResponseTime: 5000
-  # - name: E-mails (Mailjet)
-  #   url: https://app.odres.io/health/mail/
-  #   maxResponseTime: 5000
-  # - name: OdStaff
-  #   url: https://app.odres.io/health/odstaff/
-  #   maxResponseTime: 5000
-  # - name: OdKiosk
-  #   url: https://app.odres.io/health/odkiosk/
-  #   maxResponseTime: 5000
-  # - name: OdStock
-  #   url: https://app.odres.io/health/odstock/
-  #   maxResponseTime: 5000
+  - name: E-mails (Mailjet)
+    url: https://app.odres.io/health/mail/
+    maxResponseTime: 5000
+  - name: OdStaff
+    url: https://app.odres.io/health/odstaff/
+    maxResponseTime: 5000
+  - name: OdKiosk
+    url: https://app.odres.io/health/odkiosk/
+    maxResponseTime: 5000
+  - name: OdStock
+    url: https://app.odres.io/health/odstock/
+    maxResponseTime: 5000
 
   # À venir, service pas encore en ligne : ne pas activer. Ces deux services n'existent pas encore dans l'outil
   # et leur adresse de contrôle répond 404. À activer seulement le jour où le service et son contrôle existent.
